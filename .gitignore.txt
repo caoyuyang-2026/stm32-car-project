@@ -1,0 +1,21 @@
+# Keil编译生成文件
+*.hex
+*.axf
+*.bin
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.sct
+*.dep
+*.htm
+# 压缩包
+*.zip
+*.rar
+*.7z
+# 系统缓存
+Thumbs.db
+.DS_Store
+# keil工程缓存
+*.uvgui.*
